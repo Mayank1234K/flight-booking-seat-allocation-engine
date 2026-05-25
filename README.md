@@ -22,3 +22,10 @@ Process flight bookings, validate records, allocate seats, and generate reports.
 
 ```text
 flight_booking_engine/
+
+ ## Features
+- Flight validation
+- Seat allocation
+- Waitlist handling
+- CSV report generation
+- Unit testing
