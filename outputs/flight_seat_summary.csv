@@ -1,0 +1,6 @@
+flight_id,total_seats,booked_seats,remaining_seats
+F001,180,2,178
+F002,120,1,119
+F003,150,4,146
+F004,200,6,194
+F005,90,0,90
